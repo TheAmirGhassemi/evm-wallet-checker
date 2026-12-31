@@ -1,0 +1,17 @@
+{
+  "name": "evm-wallet-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect EVM addresses across Ethereum, Base, Arbitrum, Optimism, and Ink Chain.",
+  "type": "module",
+  "bin": {
+    "evm-check": "./check.mjs"
+  },
+  "scripts": {
+    "start": "node check.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "Amir Ghassemi"
+}
